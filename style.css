@@ -95,6 +95,15 @@ h3 { font-size: 1.2rem; margin: 0 0 8px; }
 }
 .when { color: var(--gold); font-weight: 600; }
 
+/* ===== Beyond Work (family photo) ===== */
+.personal-grid { display: grid; grid-template-columns: 360px 1fr; gap: 40px; align-items: center; }
+.family-photo { margin: 0; }
+.family-photo img {
+  width: 100%; height: auto; display: block;
+  border-radius: 8px; box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+.family-photo figcaption { margin-top: 10px; font-size: 0.9rem; color: var(--muted); font-style: italic; text-align: center; }
+
 /* ===== Contact ===== */
 .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
 
@@ -107,6 +116,8 @@ h3 { font-size: 1.2rem; margin: 0 0 8px; }
   .photo-frame { width: 200px; height: 230px; }
   h1 { font-size: 2rem; }
   .contact-grid { grid-template-columns: 1fr; }
+  .personal-grid { grid-template-columns: 1fr; gap: 24px; }
+  .family-photo { max-width: 360px; margin: 0 auto; }
   .timeline .item { grid-template-columns: 1fr; gap: 2px; }
   .nav { gap: 14px; }
 }
