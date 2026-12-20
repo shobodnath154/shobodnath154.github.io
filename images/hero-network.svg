@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3d0614"/>
+      <stop offset="0.55" stop-color="#5e0a20"/>
+      <stop offset="1" stop-color="#840029"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.35" r="0.6">
+      <stop offset="0" stop-color="#d9a441" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#d9a441" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.3" fill="#ffffff" fill-opacity="0.07"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="700" fill="url(#bg)"/>
+  <rect width="1600" height="700" fill="url(#dots)"/>
+  <rect width="1600" height="700" fill="url(#glow)"/>
+
+  <!-- latitude / longitude lines -->
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1.2">
+    <ellipse cx="1180" cy="360" rx="420" ry="300"/>
+    <ellipse cx="1180" cy="360" rx="300" ry="300"/>
+    <ellipse cx="1180" cy="360" rx="160" ry="300"/>
+    <line x1="760" y1="360" x2="1600" y2="360"/>
+    <path d="M790 220 Q1180 180 1570 220"/>
+    <path d="M790 500 Q1180 540 1570 500"/>
+  </g>
+
+  <!-- trade routes -->
+  <g fill="none" stroke="#d9a441" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="2 9" stroke-opacity="0.85">
+    <path d="M880 430 Q1010 230 1200 300"/>
+    <path d="M1200 300 Q1330 170 1460 250"/>
+    <path d="M1200 300 Q1260 470 1400 500"/>
+    <path d="M880 430 Q1050 560 1400 500"/>
+    <path d="M1460 250 Q1520 380 1400 500"/>
+    <path d="M640 260 Q760 300 880 430"/>
+    <path d="M1020 160 Q1110 200 1200 300"/>
+  </g>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.25" stroke-width="1.4">
+    <path d="M1020 160 Q1240 90 1460 250"/>
+    <path d="M640 260 Q820 120 1020 160"/>
+  </g>
+
+  <!-- nodes -->
+  <g>
+    <g fill="#d9a441">
+      <circle cx="880" cy="430" r="7"/>
+      <circle cx="1200" cy="300" r="9"/>
+      <circle cx="1460" cy="250" r="7"/>
+      <circle cx="1400" cy="500" r="7"/>
+      <circle cx="1020" cy="160" r="5"/>
+      <circle cx="640" cy="260" r="5"/>
+    </g>
+    <g fill="none" stroke="#d9a441" stroke-opacity="0.35" stroke-width="2">
+      <circle cx="1200" cy="300" r="22"/>
+      <circle cx="880" cy="430" r="17"/>
+      <circle cx="1460" cy="250" r="17"/>
+      <circle cx="1400" cy="500" r="17"/>
+    </g>
+  </g>
+
+  <!-- small leaf and container glyphs along the routes -->
+  <g fill="#ffffff" fill-opacity="0.55">
+    <rect x="1305" y="203" width="22" height="12" rx="2"/>
+    <rect x="1290" y="455" width="22" height="12" rx="2"/>
+    <rect x="985" y="292" width="22" height="12" rx="2"/>
+  </g>
+  <path d="M1110 520 c20 -30 55 -32 70 -30 c-2 18 -20 50 -64 42 z" fill="#9cc27a" fill-opacity="0.55"/>
+  <path d="M1116 532 q24 -20 54 -36" stroke="#3d0614" stroke-opacity="0.5" stroke-width="2" fill="none"/>
+</svg>
